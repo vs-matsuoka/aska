@@ -4803,11 +4803,11 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@storybook/core@npm:8.6.17":
-  version: 8.6.17
-  resolution: "@storybook/core@npm:8.6.17"
+"@storybook/core@npm:8.6.20":
+  version: 8.6.20
+  resolution: "@storybook/core@npm:8.6.20"
   dependencies:
-    "@storybook/theming": "npm:8.6.17"
+    "@storybook/theming": "npm:8.6.20"
     better-opn: "npm:^3.0.2"
     browser-assert: "npm:^1.2.1"
     esbuild: "npm:^0.18.0 || ^0.19.0 || ^0.20.0 || ^0.21.0 || ^0.22.0 || ^0.23.0 || ^0.24.0 || ^0.25.0"
@@ -4823,7 +4823,7 @@ __metadata:
   peerDependenciesMeta:
     prettier:
       optional: true
-  checksum: 10c0/4b1b00f2c5c55b12a02f7b0bf5ae34d790a3f76f034f4f5af0d4e95d9bc9b7fa92b618b1f002e5d66b3e7f2bba8bc56c8075c902356da43227b457792dd5c740
+  checksum: 10c0/710adb2ba170f406856a97a7bfba423493b1b2ed5411bfd2d14499bf09e29453acc77fc605542b8864080993629e9833c4244e65c7a672ff1a0f422157fc2a71
   languageName: node
   linkType: hard
 
@@ -5281,12 +5281,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@storybook/theming@npm:8.6.17":
-  version: 8.6.17
-  resolution: "@storybook/theming@npm:8.6.17"
+"@storybook/theming@npm:8.6.20":
+  version: 8.6.20
+  resolution: "@storybook/theming@npm:8.6.20"
   peerDependencies:
     storybook: ^8.2.0 || ^8.3.0-0 || ^8.4.0-0 || ^8.5.0-0 || ^8.6.0-0
-  checksum: 10c0/d9856f69f30c1294ebec131dcab742ce1d723c932704ff28a4e3bd37b17fde59a18c72c7ce917f9d577eec36733e368aa363092198a1fdfa49c3c65c5f498fb3
+  checksum: 10c0/aef0cc591695ffdc1e4a699bc1393057890d31e967622b9221a92dcbb09dc21a6c260c5ebc4016278d1950359b5901edc340f0b55f5f117a339e0634b021bba0
   languageName: node
   linkType: hard
 
@@ -18184,10 +18184,10 @@ __metadata:
   linkType: hard
 
 "storybook@npm:^8.0.0":
-  version: 8.6.17
-  resolution: "storybook@npm:8.6.17"
+  version: 8.6.20
+  resolution: "storybook@npm:8.6.20"
   dependencies:
-    "@storybook/core": "npm:8.6.17"
+    "@storybook/core": "npm:8.6.20"
   peerDependencies:
     prettier: ^2 || ^3
   peerDependenciesMeta:
@@ -18197,7 +18197,7 @@ __metadata:
     getstorybook: ./bin/index.cjs
     sb: ./bin/index.cjs
     storybook: ./bin/index.cjs
-  checksum: 10c0/7e83865ce43a884bf4956516017dcb510b5ca214b33bcb125a32d80bddcde370dc3f56b9ef2156a58f24ec3fa2df77de3e8d4add36c10e5319ea3011766ab73c
+  checksum: 10c0/361eeddc89a510e7321e64e019964ab940b9c6fbb7553a9d8a0f06785797856bc55717a8cfbf1f1f858eaa6d51473540d5268b5f92f6ddd40fce474e889f3a98
   languageName: node
   linkType: hard
 
